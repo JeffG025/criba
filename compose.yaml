@@ -1,0 +1,11 @@
+services:
+  criba:
+    build: .
+    # Solo esta computadora: aquí vive tu CV
+    ports: ["127.0.0.1:5201:5201"]
+    env_file: [{ path: .env, required: false }]
+    environment: { ANFITRION: 0.0.0.0, PUERTO: 5201, CRIBA_BD: /app/datos/criba.db }
+    volumes: ["datos:/app/datos"]
+    restart: unless-stopped
+volumes:
+  datos:
