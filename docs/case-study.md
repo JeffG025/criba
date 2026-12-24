@@ -4,6 +4,8 @@
 **Role:** sole developer (product, backend, frontend, text analysis)
 **Stack:** TypeScript · React · Node · SQLite · Gemini (optional)
 
+**Demo:** [jeffg025.github.io/criba](https://jeffg025.github.io/criba/) (fictional data)
+
 *Versión en español: [caso-de-estudio.md](caso-de-estudio.md)*
 
 ---

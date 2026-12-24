@@ -4,6 +4,8 @@
 **Rol:** único desarrollador (producto, backend, frontend, análisis de texto)
 **Tecnologías:** TypeScript · React · Node · SQLite · Gemini (opcional)
 
+**Demo:** [jeffg025.github.io/criba](https://jeffg025.github.io/criba/) (datos ficticios)
+
 *English version: [case-study.md](case-study.md)*
 
 ---

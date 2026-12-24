@@ -8,6 +8,7 @@
 
 > Every screenshot here comes from the demo mode: the person, the companies and the jobs are fictional.
 
+- **Live demo, with fictional data: [jeffg025.github.io/criba](https://jeffg025.github.io/criba/)**
 - Case study: [English](docs/case-study.md) · [Español](docs/caso-de-estudio.md)
 
 ---

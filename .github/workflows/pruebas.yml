@@ -17,6 +17,9 @@ jobs:
       - run: pnpm test
       - run: pnpm build
       - run: pnpm build:demo
+      - if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@v5
+        with: { path: dist-demo }
   docker:
     runs-on: ubuntu-latest
     steps:
@@ -30,3 +33,13 @@ jobs:
             sleep 1
           done
           docker logs criba; exit 1
+  # Publica la demo ficticia solo si todo lo anterior pasó
+  demo:
+    if: github.event_name == 'push'
+    needs: [app, docker]
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.publicar.outputs.page_url }}' }
+    steps:
+      - id: publicar
+        uses: actions/deploy-pages@v5
